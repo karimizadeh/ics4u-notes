@@ -308,7 +308,7 @@ JavaScript is connected with `<script>`:
 ```html
 <script src="js/script.js"></script>
 ```
-The <link> and <script> elements connect the page to its external CSS and JavaScript files.
+The `<link>` and `<script>` elements connect the page to its external CSS and JavaScript files.
 
 ## Attributes
 
