@@ -1,4 +1,4 @@
-# Web Development - Forms and Validations
+# Web Development - Forms and Validations 
 
 An HTML form collects user input.
 

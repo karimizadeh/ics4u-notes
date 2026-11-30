@@ -15,7 +15,7 @@
 [](lessons/java_arrays.md)
 <!-- [](lessons/java_strings.md) -->
 [](lessons/oop.md)
-[](lessons/linked_lists.md)
+<!-- [](lessons/linked_lists.md) -->
 [](lessons/web_dev_html.md)
 [](lessons/web_dev_css.md)
 [](lessons/web_dev_js.md)

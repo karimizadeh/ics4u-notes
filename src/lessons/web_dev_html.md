@@ -1,4 +1,4 @@
-# Web Development - HTML Basics
+# Web Development - HTML Basics 
 
 ## The Internet vs. the Web
 

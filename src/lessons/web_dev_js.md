@@ -1,4 +1,4 @@
-# Web Development - JavaScript Basics
+# Web Development - JavaScript Basics 
 
 JavaScript is a programming language that runs in the browser. It can be used to:
 
