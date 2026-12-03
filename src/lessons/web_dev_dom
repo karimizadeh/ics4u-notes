@@ -1,7 +1,5 @@
 # Web Development - JavaScript DOM
 
-## What is the DOM?
-
 DOM stands for **Document Object Model**.
 
 When the browser loads an HTML page, it creates a live version of the page that JavaScript can access and change.
